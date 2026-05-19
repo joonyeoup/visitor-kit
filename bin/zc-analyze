@@ -1,0 +1,5 @@
+#!/bin/bash
+# zc-analyze — deterministic visitor pipeline entrypoint.
+# Usage: zc-analyze /path/to/image.jpg [--name "Jane Doe"]
+#        zc-analyze --selftest
+exec python3 "$HOME/.zeroclaw/visitor_pipeline.py" "$@"
